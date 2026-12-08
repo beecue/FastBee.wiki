@@ -37,6 +37,7 @@ it in the web console, you can repeat the same flow with your own device.
 - [English repository README](https://github.com/kerwincui/FastBee/blob/master/README.en.md)
 - [Source code and license](https://github.com/kerwincui/FastBee)
 - [Report an issue](https://github.com/kerwincui/FastBee/issues)
+- [Connect your first MQTT device](Connect-your-first-MQTT-device)
 
 If you run into a problem, include your FastBee version, deployment method,
 and the steps to reproduce it. For device connection issues, include the
